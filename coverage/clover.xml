@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1797650821293" clover="3.2.0">
+  <project timestamp="1797650821293" name="All files">
+    <metrics statements="164" coveredstatements="163" conditionals="111" coveredconditionals="111" methods="64" coveredmethods="63" elements="339" coveredelements="337" complexity="0" loc="164" ncloc="164" packages="5" files="15" classes="15"/>
+    <package name="src">
+      <metrics statements="17" coveredstatements="16" conditionals="15" coveredconditionals="15" methods="8" coveredmethods="7"/>
+      <file name="App.jsx" path="/Users/tomsmagiclaptop/gitrepos/flight-booking-spa/src/App.jsx">
+        <metrics statements="17" coveredstatements="16" conditionals="15" coveredconditionals="15" methods="8" coveredmethods="7"/>
+        <line num="11" count="1" type="stmt"/>
+        <line num="21" count="11" type="cond" truecount="6" falsecount="0"/>
+        <line num="23" count="4" type="stmt"/>
+        <line num="32" count="2" type="stmt"/>
+        <line num="34" count="2" type="stmt"/>
+        <line num="36" count="1" type="stmt"/>
+        <line num="38" count="1" type="stmt"/>
+        <line num="40" count="1" type="stmt"/>
+        <line num="45" count="14" type="stmt"/>
+        <line num="46" count="14" type="stmt"/>
+        <line num="49" count="2" type="stmt"/>
+        <line num="59" count="14" type="stmt"/>
+        <line num="68" count="4" type="stmt"/>
+        <line num="76" count="2" type="stmt"/>
+        <line num="78" count="1" type="stmt"/>
+        <line num="88" count="0" type="stmt"/>
+        <line num="98" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.components">
+      <metrics statements="59" coveredstatements="59" conditionals="44" coveredconditionals="44" methods="34" coveredmethods="34"/>
+      <file name="Confirmation.jsx" path="/Users/tomsmagiclaptop/gitrepos/flight-booking-spa/src/components/Confirmation.jsx">
+        <metrics statements="4" coveredstatements="4" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
+        <line num="5" count="2" type="stmt"/>
+        <line num="6" count="2" type="stmt"/>
+        <line num="8" count="2" type="stmt"/>
+        <line num="28" count="2" type="stmt"/>
+      </file>
+      <file name="ErrorSummary.jsx" path="/Users/tomsmagiclaptop/gitrepos/flight-booking-spa/src/components/ErrorSummary.jsx">
+        <metrics statements="2" coveredstatements="2" conditionals="4" coveredconditionals="4" methods="1" coveredmethods="1"/>
+        <line num="2" count="163" type="cond" truecount="2" falsecount="0"/>
+        <line num="3" count="5" type="stmt"/>
+      </file>
+      <file name="FlightResults.jsx" path="/Users/tomsmagiclaptop/gitrepos/flight-booking-spa/src/components/FlightResults.jsx">
+        <metrics statements="9" coveredstatements="9" conditionals="8" coveredconditionals="8" methods="4" coveredmethods="4"/>
+        <line num="7" count="10" type="stmt"/>
+        <line num="8" count="10" type="stmt"/>
+        <line num="9" count="10" type="stmt"/>
+        <line num="10" count="10" type="cond" truecount="2" falsecount="0"/>
+        <line num="12" count="10" type="stmt"/>
+        <line num="29" count="45" type="stmt"/>
+        <line num="30" count="45" type="stmt"/>
+        <line num="44" count="135" type="stmt"/>
+        <line num="49" count="3" type="stmt"/>
+      </file>
+      <file name="FormField.jsx" path="/Users/tomsmagiclaptop/gitrepos/flight-booking-spa/src/components/FormField.jsx">
+        <metrics statements="3" coveredstatements="3" conditionals="6" coveredconditionals="6" methods="1" coveredmethods="1"/>
+        <line num="6" count="676" type="stmt"/>
+        <line num="7" count="676" type="stmt"/>
+        <line num="13" count="676" type="stmt"/>
+      </file>
+      <file name="PassengerForm.jsx" path="/Users/tomsmagiclaptop/gitrepos/flight-booking-spa/src/components/PassengerForm.jsx">
+        <metrics statements="21" coveredstatements="21" conditionals="12" coveredconditionals="12" methods="13" coveredmethods="13"/>
+        <line num="9" count="12" type="stmt"/>
+        <line num="12" count="132" type="stmt"/>
+        <line num="13" count="132" type="stmt"/>
+        <line num="14" count="7" type="stmt"/>
+        <line num="16" count="132" type="stmt"/>
+        <line num="17" count="132" type="stmt"/>
+        <line num="18" count="132" type="stmt"/>
+        <line num="21" count="122" type="stmt"/>
+        <line num="22" count="192" type="cond" truecount="2" falsecount="0"/>
+        <line num="27" count="5" type="stmt"/>
+        <line num="29" count="5" type="stmt"/>
+        <line num="30" count="8" type="stmt"/>
+        <line num="32" count="5" type="stmt"/>
+        <line num="33" count="5" type="cond" truecount="2" falsecount="0"/>
+        <line num="36" count="132" type="stmt"/>
+        <line num="50" count="210" type="cond" truecount="2" falsecount="0"/>
+        <line num="51" count="210" type="stmt"/>
+        <line num="52" count="210" type="stmt"/>
+        <line num="60" count="22" type="stmt"/>
+        <line num="68" count="44" type="stmt"/>
+        <line num="77" count="56" type="stmt"/>
+      </file>
+      <file name="SearchForm.jsx" path="/Users/tomsmagiclaptop/gitrepos/flight-booking-spa/src/components/SearchForm.jsx">
+        <metrics statements="14" coveredstatements="14" conditionals="6" coveredconditionals="6" methods="9" coveredmethods="9"/>
+        <line num="9" count="30" type="stmt"/>
+        <line num="13" count="31" type="cond" truecount="2" falsecount="0"/>
+        <line num="14" count="31" type="stmt"/>
+        <line num="17" count="16" type="stmt"/>
+        <line num="18" count="16" type="stmt"/>
+        <line num="25" count="8" type="stmt"/>
+        <line num="26" count="8" type="stmt"/>
+        <line num="27" count="8" type="stmt"/>
+        <line num="28" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="31" count="31" type="stmt"/>
+        <line num="41" count="310" type="stmt"/>
+        <line num="52" count="310" type="stmt"/>
+        <line num="65" count="248" type="stmt"/>
+        <line num="66" count="248" type="stmt"/>
+      </file>
+      <file name="Stepper.jsx" path="/Users/tomsmagiclaptop/gitrepos/flight-booking-spa/src/components/Stepper.jsx">
+        <metrics statements="5" coveredstatements="5" conditionals="8" coveredconditionals="8" methods="3" coveredmethods="3"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="9" count="28" type="stmt"/>
+        <line num="11" count="14" type="stmt"/>
+        <line num="15" count="56" type="cond" truecount="4" falsecount="0"/>
+        <line num="16" count="56" type="stmt"/>
+      </file>
+      <file name="TripSummary.jsx" path="/Users/tomsmagiclaptop/gitrepos/flight-booking-spa/src/components/TripSummary.jsx">
+        <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="6" count="134" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.data">
+      <metrics statements="19" coveredstatements="19" conditionals="7" coveredconditionals="7" methods="6" coveredmethods="6"/>
+      <file name="flights.js" path="/Users/tomsmagiclaptop/gitrepos/flight-booking-spa/src/data/flights.js">
+        <metrics statements="19" coveredstatements="19" conditionals="7" coveredconditionals="7" methods="6" coveredmethods="6"/>
+        <line num="3" count="5" type="stmt"/>
+        <line num="16" count="5" type="stmt"/>
+        <line num="22" count="5" type="stmt"/>
+        <line num="23" count="5" type="stmt"/>
+        <line num="26" count="992" type="stmt"/>
+        <line num="31" count="16" type="stmt"/>
+        <line num="32" count="16" type="stmt"/>
+        <line num="33" count="112" type="stmt"/>
+        <line num="35" count="16" type="stmt"/>
+        <line num="40" count="19" type="cond" truecount="5" falsecount="0"/>
+        <line num="42" count="16" type="stmt"/>
+        <line num="43" count="16" type="stmt"/>
+        <line num="45" count="16" type="stmt"/>
+        <line num="46" count="80" type="cond" truecount="2" falsecount="0"/>
+        <line num="47" count="80" type="stmt"/>
+        <line num="48" count="80" type="stmt"/>
+        <line num="49" count="80" type="stmt"/>
+        <line num="51" count="80" type="stmt"/>
+        <line num="61" count="240" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.hooks">
+      <metrics statements="4" coveredstatements="4" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
+      <file name="useFocusOnMount.js" path="/Users/tomsmagiclaptop/gitrepos/flight-booking-spa/src/hooks/useFocusOnMount.js">
+        <metrics statements="4" coveredstatements="4" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
+        <line num="6" count="144" type="stmt"/>
+        <line num="7" count="144" type="stmt"/>
+        <line num="8" count="19" type="stmt"/>
+        <line num="10" count="144" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.utils">
+      <metrics statements="65" coveredstatements="65" conditionals="45" coveredconditionals="45" methods="14" coveredmethods="14"/>
+      <file name="confirmation.js" path="/Users/tomsmagiclaptop/gitrepos/flight-booking-spa/src/utils/confirmation.js">
+        <metrics statements="6" coveredstatements="6" conditionals="1" coveredconditionals="1" methods="1" coveredmethods="1"/>
+        <line num="2" count="2" type="stmt"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="6" count="3" type="stmt"/>
+        <line num="7" count="3" type="stmt"/>
+        <line num="8" count="18" type="stmt"/>
+        <line num="10" count="3" type="stmt"/>
+      </file>
+      <file name="pricing.js" path="/Users/tomsmagiclaptop/gitrepos/flight-booking-spa/src/utils/pricing.js">
+        <metrics statements="12" coveredstatements="12" conditionals="8" coveredconditionals="8" methods="3" coveredmethods="3"/>
+        <line num="1" count="4" type="stmt"/>
+        <line num="2" count="4" type="stmt"/>
+        <line num="5" count="408" type="stmt"/>
+        <line num="10" count="141" type="cond" truecount="4" falsecount="0"/>
+        <line num="11" count="2" type="stmt"/>
+        <line num="13" count="139" type="cond" truecount="4" falsecount="0"/>
+        <line num="14" count="3" type="stmt"/>
+        <line num="17" count="136" type="stmt"/>
+        <line num="18" count="136" type="stmt"/>
+        <line num="19" count="136" type="stmt"/>
+        <line num="26" count="4" type="stmt"/>
+        <line num="32" count="670" type="stmt"/>
+      </file>
+      <file name="time.js" path="/Users/tomsmagiclaptop/gitrepos/flight-booking-spa/src/utils/time.js">
+        <metrics statements="22" coveredstatements="22" conditionals="8" coveredconditionals="8" methods="7" coveredmethods="7"/>
+        <line num="4" count="100" type="stmt"/>
+        <line num="5" count="100" type="stmt"/>
+        <line num="6" count="100" type="stmt"/>
+        <line num="7" count="100" type="stmt"/>
+        <line num="11" count="69" type="stmt"/>
+        <line num="15" count="31" type="stmt"/>
+        <line num="16" count="31" type="stmt"/>
+        <line num="20" count="144" type="stmt"/>
+        <line num="21" count="144" type="stmt"/>
+        <line num="31" count="82" type="stmt"/>
+        <line num="32" count="82" type="stmt"/>
+        <line num="33" count="82" type="stmt"/>
+        <line num="34" count="82" type="stmt"/>
+        <line num="35" count="82" type="stmt"/>
+        <line num="42" count="228" type="stmt"/>
+        <line num="43" count="228" type="cond" truecount="2" falsecount="0"/>
+        <line num="44" count="228" type="cond" truecount="2" falsecount="0"/>
+        <line num="45" count="228" type="stmt"/>
+        <line num="49" count="48" type="stmt"/>
+        <line num="50" count="48" type="stmt"/>
+        <line num="51" count="48" type="cond" truecount="2" falsecount="0"/>
+        <line num="52" count="47" type="cond" truecount="2" falsecount="0"/>
+      </file>
+      <file name="validation.js" path="/Users/tomsmagiclaptop/gitrepos/flight-booking-spa/src/utils/validation.js">
+        <metrics statements="25" coveredstatements="25" conditionals="28" coveredconditionals="28" methods="3" coveredmethods="3"/>
+        <line num="3" count="4" type="stmt"/>
+        <line num="4" count="4" type="stmt"/>
+        <line num="9" count="17" type="stmt"/>
+        <line num="11" count="17" type="cond" truecount="2" falsecount="0"/>
+        <line num="12" count="17" type="cond" truecount="2" falsecount="0"/>
+        <line num="13" count="2" type="stmt"/>
+        <line num="14" count="15" type="cond" truecount="2" falsecount="0"/>
+        <line num="15" count="2" type="stmt"/>
+        <line num="18" count="17" type="cond" truecount="2" falsecount="0"/>
+        <line num="19" count="1" type="stmt"/>
+        <line num="20" count="16" type="cond" truecount="2" falsecount="0"/>
+        <line num="21" count="2" type="stmt"/>
+        <line num="24" count="17" type="cond" truecount="5" falsecount="0"/>
+        <line num="25" count="3" type="stmt"/>
+        <line num="28" count="17" type="stmt"/>
+        <line num="32" count="15" type="stmt"/>
+        <line num="34" count="15" type="cond" truecount="2" falsecount="0"/>
+        <line num="35" count="15" type="cond" truecount="2" falsecount="0"/>
+        <line num="37" count="15" type="cond" truecount="2" falsecount="0"/>
+        <line num="38" count="10" type="cond" truecount="2" falsecount="0"/>
+        <line num="39" count="2" type="stmt"/>
+        <line num="40" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="41" count="4" type="stmt"/>
+        <line num="45" count="15" type="stmt"/>
+        <line num="49" count="14" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
