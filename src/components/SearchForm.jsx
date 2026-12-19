@@ -1,17 +1,19 @@
 import { useState } from 'react';
-import { AIRPORTS } from '../data/flights.js';
 import { addDaysISO, todayISO } from '../utils/time.js';
 import { MAX_PASSENGERS, hasErrors, validateSearch } from '../utils/validation.js';
 import ErrorSummary from './ErrorSummary.jsx';
 import FormField from './FormField.jsx';
+import RequestError from './RequestError.jsx';
 
 export function defaultSearch() {
   return { from: '', to: '', date: addDaysISO(todayISO(), 7), passengers: 1 };
 }
 
-export default function SearchForm({ initialValues, onSearch }) {
+export default function SearchForm({ airports, initialValues, onSearch }) {
   const [values, setValues] = useState(initialValues ?? defaultSearch());
   const [errors, setErrors] = useState({});
+  const [submitting, setSubmitting] = useState(false);
+  const [requestError, setRequestError] = useState('');
 
   function handleChange(event) {
     const { name, value } = event.target;
@@ -21,23 +23,34 @@ export default function SearchForm({ initialValues, onSearch }) {
     }));
   }
 
-  function handleSubmit(event) {
+  async function handleSubmit(event) {
     event.preventDefault();
     const found = validateSearch(values);
     setErrors(found);
-    if (!hasErrors(found)) onSearch(values);
+    setRequestError('');
+    if (hasErrors(found) || submitting) return;
+
+    setSubmitting(true);
+    try {
+      // On success the app moves to the results step and this form unmounts.
+      await onSearch(values);
+    } catch (error) {
+      setRequestError(error.message);
+      setSubmitting(false);
+    }
   }
 
   return (
     <section aria-labelledby="search-heading">
       <h2 id="search-heading">Find a flight</h2>
       <ErrorSummary count={Object.keys(errors).length} subject="your search" />
+      <RequestError message={requestError} />
 
       <form className="search-form" onSubmit={handleSubmit} noValidate>
         <FormField id="from" label="From" error={errors.from}>
           <select name="from" value={values.from} onChange={handleChange}>
             <option value="">Select departure airport</option>
-            {AIRPORTS.map((airport) => (
+            {airports.map((airport) => (
               <option key={airport.code} value={airport.code}>
                 {airport.city} ({airport.code})
               </option>
@@ -48,7 +61,7 @@ export default function SearchForm({ initialValues, onSearch }) {
         <FormField id="to" label="To" error={errors.to}>
           <select name="to" value={values.to} onChange={handleChange}>
             <option value="">Select arrival airport</option>
-            {AIRPORTS.map((airport) => (
+            {airports.map((airport) => (
               <option key={airport.code} value={airport.code}>
                 {airport.city} ({airport.code})
               </option>
@@ -70,8 +83,8 @@ export default function SearchForm({ initialValues, onSearch }) {
           </select>
         </FormField>
 
-        <button type="submit" className="button button--primary">
-          Search flights
+        <button type="submit" className="button button--primary" aria-disabled={submitting}>
+          {submitting ? 'Searching…' : 'Search flights'}
         </button>
       </form>
     </section>

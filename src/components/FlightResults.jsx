@@ -1,12 +1,10 @@
-import { getAirport } from '../data/flights.js';
 import { useFocusOnMount } from '../hooks/useFocusOnMount.js';
 import { formatCurrency } from '../utils/pricing.js';
 import { formatDate, formatDuration, formatTime } from '../utils/time.js';
 
-export default function FlightResults({ search, flights, onSelect, onBack }) {
+export default function FlightResults({ search, route, flights, onSelect, onBack }) {
   const headingRef = useFocusOnMount();
-  const origin = getAirport(search.from);
-  const destination = getAirport(search.to);
+  const { origin, destination } = route;
   const passengerLabel = search.passengers === 1 ? '1 passenger' : `${search.passengers} passengers`;
 
   return (

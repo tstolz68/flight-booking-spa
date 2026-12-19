@@ -1,14 +1,14 @@
-import { getAirport } from '../data/flights.js';
 import { formatCurrency } from '../utils/pricing.js';
 import { formatDate, formatTime } from '../utils/time.js';
 
-export default function TripSummary({ search, flight, fare, totals }) {
+export default function TripSummary({ search, route, flight, fare, totals }) {
+  const { origin, destination } = route;
   return (
     <dl className="trip-summary">
       <div>
         <dt>Route</dt>
         <dd>
-          {getAirport(flight.from).city} ({flight.from}) to {getAirport(flight.to).city} ({flight.to})
+          {origin.city} ({origin.code}) to {destination.city} ({destination.code})
         </dd>
       </div>
       <div>

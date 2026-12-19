@@ -196,6 +196,11 @@ select {
   margin: 0.5rem 0 1rem;
 }
 
+.button--inline {
+  margin: 0;
+  color: var(--color-error);
+}
+
 /* Results */
 .flight-list {
   list-style: none;

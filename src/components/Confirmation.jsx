@@ -1,7 +1,7 @@
 import { useFocusOnMount } from '../hooks/useFocusOnMount.js';
 import TripSummary from './TripSummary.jsx';
 
-export default function Confirmation({ search, flight, fare, booking, onReset }) {
+export default function Confirmation({ search, route, flight, fare, booking, onReset }) {
   const headingRef = useFocusOnMount();
   const [primary] = booking.passengers;
 
@@ -20,7 +20,7 @@ export default function Confirmation({ search, flight, fare, booking, onReset })
         We sent your itinerary to <strong>{primary.email}</strong>.
       </p>
 
-      <TripSummary search={search} flight={flight} fare={fare} totals={booking.totals} />
+      <TripSummary search={search} route={route} flight={flight} fare={fare} totals={booking.totals} />
 
       <h3>Passengers</h3>
       <ul className="passenger-list">
