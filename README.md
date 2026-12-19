@@ -1,0 +1,1 @@
+This is a single-page flight booking application in React with search, fare selection, and passenger form flows. This also inlcudes unit and component tests with Jest and React Testing Library, plus end-to-end tests of the booking flow in Cypress.
